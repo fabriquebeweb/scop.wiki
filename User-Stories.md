@@ -25,11 +25,17 @@ Cette seconde étape présente une page offrant 4 possibilités de navigation:
 > > Au clic sur l'ongle je suis redirigé vers la page d'accueil de l'AG <br>
  
 > 4- L'onglet "Procuration" <br>
-> > Au clic sur l'onglet je suis redirigé vers la page des pouvoirs que je donne et celle qui m'ont été attribuées <br>
+> > Au clic sur l'onglet je suis redirigé vers la page des pouvoirs qui m'ont été attribuées. Je peux également donner procuration à un sociétaire. Mes actions peuvent être de 2 ordres:
+> > > Au clic sur le bouton "Procuration":
+> > > > Je donne procuration et auquel cas je choisis dans un menu déroulant la personne
+> > > > J'annule la procuration <br>
 
 **Étape 3**
 
-Au moment où un vote doit intervenir je vais devoir interagir avec l'application. 
+Au moment où un vote doit intervenir je vais devoir interagir avec l'application. 2 possibilités:
+> 1- Si personne ne m'a donné de procuration, une question m'est soumise ainsi qu'une invitation à confirmer mon choix. Puis une seconde fenêtre s'ouvre affichant le résultat du vote concerné
+
+> 2- Si j'ai une ou plusieurs procurations, une question m'est soumise ainsi qu'une invitation à confirmer mon choix. Puis une seconde fenêtre m'est proposée avec les votes à réaliser pour les personnes qui m'auront mandatées. Enfin, une troisième fenêtre s'ouvre affichant le résultat du vote concerné
 
  
 
