@@ -21,6 +21,8 @@ Grace à XXscop, il est maintenant possible de gérer une assemblée générale 
 ## L'administrateur :
 L'administrateur (ou l'animateur) est la personne qui gère l'assemblée générale.
 Cette personne aura la possibilité de :
+* visualiser les assemblées générales à venir
+* visualiser les assemblées générales passées et y générer un compte-rendu
 * créer les assemblées générales
 * générer les convocations
 * générer des documents tels que les pouvoirs ou l'ordre du jour
