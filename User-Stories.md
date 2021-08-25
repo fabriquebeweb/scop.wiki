@@ -1,4 +1,4 @@
-## Je suis un utilisateur (sociétaire)
+## Je suis un sociétaire
 
 - J'ai reçu de l'administrateur de la SCOP une invitation pour participer à une Assemblée Générale (AG) sous forme de lien url.
 - Je clique sur le lien et l'application XXscop installée sur mon mobile s'ouvre:
