@@ -48,6 +48,7 @@ En tant qu'animateur (administrateur) de l'AG je suis responsable de l'organisat
 
 Nous avons 2 cas de figure :
 > 1- J'accède au portail pour la première fois
+
 Le portail m'invite à personnaliser mon espace. 3 niveaux de personnalisation:
 
 > a. Les statuts
