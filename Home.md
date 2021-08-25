@@ -4,11 +4,11 @@ Bienvenue sur le wiki de "XXScop"
 
 XXscop est une plateforme de gestion des assemblées générales à distance destinée aux S.C.O.P.
 Entre autre, les utilisateurs pourront :
--voter en direct
--accéder à certains fichiers
--donner pouvoir à un autre sociétaire en cas d'impossibilité de participation
--obtenir un calcul des différentes majorités fiable
--obtenir un direct le résultat des mentions votées
+* voter en direct
+* accéder à certains fichiers
+* donner pouvoir à un autre sociétaire en cas d'impossibilité de participation
+* obtenir un calcul des différentes majorités fiable
+* obtenir un direct le résultat des mentions votées
 
 # Pourquoi l'utiliser?
 
@@ -21,22 +21,24 @@ Grace à XXscop, il est maintenant possible de gérer une assemblée générale 
 ## L'administrateur :
 L'administrateur (ou l'animateur) est la personne qui gère l'assemblée générale.
 Cette personne aura la possibilité de :
--créer les assemblées générales
--générer les convocations
--générer des documents tels que les pouvoirs ou l'ordre du jour
--gérer l'esthétique de l'interface afin d'ajouter son logo et les couleurs de sa S.C.O.P.
--modifier les status afin qu'ils s'adaptent à ses besoins et mettre en place les différentes règles de pouvoirs, de quorum ou encore de délai d'envoi des convocations
--visualiser les votes et les résultats en direct
--gérer les types de majorités à appliquer en fonction du type d'assemblée générale invoqué
--démarrer et stopper l'assemblée générale et les votes
+* créer les assemblées générales
+* générer les convocations
+* générer des documents tels que les pouvoirs ou l'ordre du jour
+* gérer l'esthétique de l'interface afin d'ajouter son logo et les couleurs de sa S.C.O.P.
+* modifier les status afin qu'ils s'adaptent à ses besoins et mettre en place les différentes règles de pouvoirs, de quorum ou encore de délai d'envoi des convocations
+* visualiser les votes et les résultats en direct
+* gérer les types de majorités à appliquer en fonction du type d'assemblée générale invoqué
+* démarrer et stopper l'assemblée générale et les votes
 
 ## L'utilisateur : 
 L'utilisateur est la personne qui participe à l'assemblée générale.
 Cette personne aura la possibilité de :
--participer à l'assemblée générale
--consulter les documents mis à disposition par l'administrateur
--donner pouvoir à un autre sociétaire
--annuler un pouvoir donné à un autre sociétaire
--consulter les pouvoirs qui lui ont été attribués
--voter en direct
--voir les résultats une fois le vote clôturé
+* participer à l'assemblée générale
+* consulter les documents mis à disposition par l'administrateur
+* consulter l'ordre du jour
+* donner pouvoir à un autre sociétaire
+* annuler un pouvoir donné à un autre sociétaire
+* consulter les pouvoirs qui lui ont été attribués
+* voter en direct
+* voir en direct le temps de vote restant
+* voir les résultats une fois le vote clôturé
