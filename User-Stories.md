@@ -37,5 +37,4 @@ Au moment où un vote doit intervenir je vais devoir interagir avec l'applicatio
 
 > 2- Si j'ai une ou plusieurs procurations, une question m'est soumise ainsi qu'une invitation à confirmer mon choix. Puis une seconde fenêtre m'est proposée avec les votes à réaliser pour les personnes qui m'auront mandatées. Enfin, une troisième fenêtre s'ouvre affichant le résultat du vote concerné
 
- 
-
+## Je suis l'animateur de l'AG
