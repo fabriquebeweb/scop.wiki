@@ -3,6 +3,7 @@
 ## Qu'est-ce que XXscop?
 
 XXscop est une plateforme de gestion des assemblées générales à distance destinée aux S.C.O.P.
+
 Entre autre, les utilisateurs pourront :
 * voter en direct
 * accéder à certains fichiers
@@ -14,12 +15,13 @@ Entre autre, les utilisateurs pourront :
 
 Dans la situation sanitaire actuelle et les conditions de jauge de personnes, les assemblées générales se font de plus en plus à distance et les sociétés ne sont pas forcément équipées pour ce genre de situation.
 Nous proposons donc une plateforme web ainsi qu'une application mobile afin de pallier à ce problème qui pourrait, par exemple, entrainer des erreurs de quorum, de votes ou encore de pouvoir.
-Grace à XXscop, il est maintenant possible de gérer une assemblée générale à distance, sans erreur et en sécurité.
+Grâce à XXscop, il est maintenant possible de gérer une assemblée générale à distance, sans erreur et en sécurité.
 
 ## Comment ça marche ?
 
 ### L'administrateur :
 L'administrateur (ou l'animateur) est la personne qui gère l'assemblée générale.
+
 Cette personne aura la possibilité de :
 * visualiser les assemblées générales à venir
 * visualiser les assemblées générales passées et y générer un compte-rendu
@@ -34,6 +36,7 @@ Cette personne aura la possibilité de :
 
 ### L'utilisateur : 
 L'utilisateur est la personne qui participe à l'assemblée générale.
+
 Cette personne aura la possibilité de :
 * participer à l'assemblée générale
 * consulter les documents mis à disposition par l'administrateur
