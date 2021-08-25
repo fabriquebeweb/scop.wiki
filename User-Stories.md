@@ -38,3 +38,40 @@ Au moment où un vote doit intervenir je vais devoir interagir avec l'applicatio
 > 2- Si j'ai une ou plusieurs procurations, une question m'est soumise ainsi qu'une invitation à confirmer mon choix. Puis une seconde fenêtre m'est proposée avec les votes à réaliser pour les personnes qui m'auront mandatées. Enfin, une troisième fenêtre s'ouvre affichant le résultat du vote concerné
 
 ## Je suis l'animateur de l'AG
+
+En tant qu'animateur (administrateur) de l'AG je suis responsable de l'organisation de l'évènement, c'est-à-dire envoyer les convocations et animer les débats ainsi que les votes.
+
+- J'ai reçu mes identifiants de l'UNSCOP
+- J'accède au portail avec mon identifiant et mon mot de passe. 
+
+**Étape 1**
+
+Nous avons 2 cas de figure :
+> 1- J'accède au portail pour la première fois
+Le portail m'invite à personnaliser mon espace. 3 niveaux de personnalisation:
+
+> a. Les statuts
+
+> Me permet de prendre en compte les informations propres aux statuts de ma SCOP afin poser les propriétés de mes AG :
+> * Le nombre de procurations maximum par sociétaire
+> * Le délai d’envoi des convocations
+> * Le quorum de l’AG
+> * Le type de majorité
+> * La possibilité de faire une procuration PENDANT l’AG
+
+> b. Le graphisme
+
+> Me permet de prendre en compte l'identité de ma SCOP par 
+> * Le téléversement de mon logo
+> * La personnalisation du portail à mes couleurs
+
+> c. Les membres
+
+> Me permet d'enregistrer les sociétaires de ma SCOP par 
+> * L'enregistrement individuel
+> * Le téléversement d'un fichier de contacts
+
+
+> 2- Il ne s'agit pas de ma première connexion
+
+Je suis redirigé vers la page avec la liste des AG
