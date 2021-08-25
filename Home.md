@@ -16,9 +16,9 @@ Dans la situation sanitaire actuelle et les conditions de jauge de personnes, le
 Nous proposons donc une plateforme web ainsi qu'une application mobile afin de pallier à ce problème qui pourrait, par exemple, entrainer des erreurs de quorum, de votes ou encore de pouvoir.
 Grace à XXscop, il est maintenant possible de gérer une assemblée générale à distance, sans erreur et en sécurité.
 
-##Comment ça marche ?
+## Comment ça marche ?
 
-#L'administrateur :
+# L'administrateur :
 L'administrateur (ou l'animateur) est la personne qui gère l'assemblée générale.
 Cette personne aura la possibilité de :
 -créer les assemblées générales
@@ -30,7 +30,7 @@ Cette personne aura la possibilité de :
 -gérer les types de majorités à appliquer en fonction du type d'assemblée générale invoqué
 -démarrer et stopper l'assemblée générale et les votes
 
-#L'utilisateur : 
+# L'utilisateur : 
 L'utilisateur est la personne qui participe à l'assemblée générale.
 Cette personne aura la possibilité de :
 -participer à l'assemblée générale
