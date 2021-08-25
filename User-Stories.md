@@ -74,4 +74,36 @@ Le portail m'invite à personnaliser mon espace. 3 niveaux de personnalisation:
 
 > 2- Il ne s'agit pas de ma première connexion
 
-Je suis redirigé vers la page avec la liste des AG
+Je suis redirigé vers la page avec la liste des AG. Cette page me propose 2 options:
+> 1- Créer une nouvelle AG
+> Il s'agit d'une fenêtre permettant de créer l'AG en remplissant un formulaire :
+> * Date
+> * Type d'évènement
+> * Textes soumis
+> * Questions
+
+> 2- Accéder au détail d'une AG
+Dans la même fenêtre (partie droite), affichage:
+
+> a. De la répartition des sociétaires selon qu'ils soient présents, absents, n'ont pas répondu à leur convocation
+
+> b. Du détail de l'AG sélectionnée :
+> > - visualisation des différents thèmes à aborder durant l'AG <br>
+> > Les thèmes sont présentés sous forme de chapitres en mode Overlay menu dans lesquels je peux accéder aux questions.
+
+> c. Du bouton pour débuter l'AG
+
+> Au clic sur ce bouton
+> > Si la date et l'heure de l'AG n'est pas atteinte => un message m'indique que je ne peux pas accéder à l'AG <br>
+> > Si la date et l'heure de l'AG est atteinte => je suis redirigé vers la partie du portail de l'AG destiné à l'Admin. Une fenêtre similaire à la page d'attente des users s'ouvre avec un graphique présentant l'état de l'appel ainsi qu'un bouton "Lancer la réunion".
+> > > Au clic sur le bouton la nouvelle page présente
+> > > * Le chapitrage : affiche avec la possibilité de soumettre au vote les questions une à une
+> > > > Une fois la question soumise au vote une fenêtre s'ouvre pour me présenter le résultats des votes
+> > > * Le bouton de clôture de l'AG: interrompt l'AG et renvoi vers la page d'accueil Admin
+
+
+> d. Du bouton pour convoquer les sociétaires
+
+> Au clic sur ce bouton, template d'email prérempli s'ouvre avec l'ensemble des informations liées à l'AG.
+
+> Si je clique sur le bouton "Généré email" mon client email s'ouvre pour envoi de la convocation à ma liste de diffusion en dehors du portail.
