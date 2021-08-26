@@ -1,4 +1,4 @@
-## Je suis un sociétaire
+# Je suis un sociétaire
 
 - J'ai reçu de l'administrateur de la SCOP une invitation pour participer à une Assemblée Générale (AG) sous forme de lien url.
 - Je clique sur le lien et l'application XXscop installée sur mon mobile s'ouvre:
@@ -37,7 +37,7 @@ Au moment où un vote doit intervenir je vais devoir interagir avec l'applicatio
 
 > 2- Si j'ai une ou plusieurs procurations, une question m'est soumise ainsi qu'une invitation à confirmer mon choix. Puis une seconde fenêtre m'est proposée avec les votes à réaliser pour les personnes qui m'auront mandatées. Enfin, une troisième fenêtre s'ouvre affichant le résultat du vote concerné
 
-# Prototype #
+## Prototype
 
 ## Je suis l'animateur de l'AG
 
@@ -111,4 +111,4 @@ Dans la même fenêtre (partie droite), affichage:
 
 > Si je clique sur le bouton "Généré email" mon client email s'ouvre pour envoi de la convocation à ma liste de diffusion en dehors du portail.
 
-# Prototype #
+## Prototype
