@@ -41,7 +41,7 @@ Au moment où un vote doit intervenir je vais devoir interagir avec l'applicatio
 
 Image
 
-## Je suis l'animateur de l'AG
+# Je suis l'animateur de l'AG
 
 En tant qu'animateur (administrateur) de l'AG je suis responsable de l'organisation de l'évènement, c'est-à-dire envoyer les convocations et animer les débats ainsi que les votes.
 
