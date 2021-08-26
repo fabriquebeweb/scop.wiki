@@ -39,6 +39,8 @@ Au moment où un vote doit intervenir je vais devoir interagir avec l'applicatio
 
 ## Prototype
 
+Image
+
 ## Je suis l'animateur de l'AG
 
 En tant qu'animateur (administrateur) de l'AG je suis responsable de l'organisation de l'évènement, c'est-à-dire envoyer les convocations et animer les débats ainsi que les votes.
@@ -112,3 +114,5 @@ Dans la même fenêtre (partie droite), affichage:
 > Si je clique sur le bouton "Généré email" mon client email s'ouvre pour envoi de la convocation à ma liste de diffusion en dehors du portail.
 
 ## Prototype
+
+Image
