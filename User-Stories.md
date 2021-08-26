@@ -37,6 +37,8 @@ Au moment où un vote doit intervenir je vais devoir interagir avec l'applicatio
 
 > 2- Si j'ai une ou plusieurs procurations, une question m'est soumise ainsi qu'une invitation à confirmer mon choix. Puis une seconde fenêtre m'est proposée avec les votes à réaliser pour les personnes qui m'auront mandatées. Enfin, une troisième fenêtre s'ouvre affichant le résultat du vote concerné
 
+# Prototype #
+
 ## Je suis l'animateur de l'AG
 
 En tant qu'animateur (administrateur) de l'AG je suis responsable de l'organisation de l'évènement, c'est-à-dire envoyer les convocations et animer les débats ainsi que les votes.
@@ -108,3 +110,5 @@ Dans la même fenêtre (partie droite), affichage:
 > Au clic sur ce bouton, template d'email prérempli s'ouvre avec l'ensemble des informations liées à l'AG.
 
 > Si je clique sur le bouton "Généré email" mon client email s'ouvre pour envoi de la convocation à ma liste de diffusion en dehors du portail.
+
+# Prototype #
