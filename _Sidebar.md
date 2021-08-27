@@ -10,3 +10,9 @@
    * [Prototype](https://github.com/fabriquebeweb/scop/wiki/User-Stories#prototype-1)
 ## Technologies
 1. [Socket.IO](https://github.com/fabriquebeweb/scop/wiki/Socket.io)
+2. [Angular](https://github.com/fabriquebeweb/scop/wiki/Angular)
+3. [Nest](https://github.com/fabriquebeweb/scop/wiki/Nest)
+4. [NativeScript](https://github.com/fabriquebeweb/scop/wiki/NativeScript)
+5. [TypeORM](https://github.com/fabriquebeweb/scop/wiki/TypeORM)
+6. [CDN](https://github.com/fabriquebeweb/scop/wiki/CDN)
+7. [Providers](https://github.com/fabriquebeweb/scop/wiki/Providers)
