@@ -22,5 +22,5 @@ Nest
 NativeScript
 ` nativescript.nativescript `
 
-SOCKET.IO
+Socket.IO
 ` litleleprikon.socket-io-vscode `
