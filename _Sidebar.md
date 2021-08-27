@@ -8,7 +8,7 @@
    * [Prototype](https://github.com/fabriquebeweb/scop/wiki/User-Stories#prototype)
 2. [Je suis un animateur de l'AG](https://github.com/fabriquebeweb/scop/wiki/User-Stories#je-suis-lanimateur-de-lag)
    * [Prototype](https://github.com/fabriquebeweb/scop/wiki/User-Stories#prototype-1)
-##Charte graphique
+## Charte graphique
 ## Technologies
 1. [Socket.IO](https://github.com/fabriquebeweb/scop/wiki/Socket.io)
 2. [Angular](https://github.com/fabriquebeweb/scop/wiki/Angular)
