@@ -1,1 +1,13 @@
-Documentation des technologies utilisées dans le projet.
+# Angular
+
+# Nest
+
+# NativeScript
+
+# Socket.IO
+
+# TypeORM
+
+# CDN
+
+# Providers
