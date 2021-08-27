@@ -8,3 +8,4 @@ Socket.IO is a library that enables real-time, bidirectional and event-based com
 Diagram for bidirectional communication
 
 There are also several client implementation in other languages, which are maintained by the community:
+![photo](https://socket.io/images/bidirectional-communication.png)
