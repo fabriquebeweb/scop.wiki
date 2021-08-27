@@ -16,6 +16,7 @@ Tag `latest`
 
 ## Extensions VSCode
 Général
+` christian-kohler.npm-intellisense `
 ` rangav.vscode-thunder-client `
 ` esbenp.prettier-vscode `
 
