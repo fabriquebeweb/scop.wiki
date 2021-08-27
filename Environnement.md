@@ -8,16 +8,19 @@ TAG `latest`
 ` $ docker run -dti --name CONTAINER_NAME -p CONTAINER_PORT:80 bwb34/scop:latest `
 
 ## Extensions VSCode
-GENERAL
+Général
 ` esbenp.prettier-vscode `
 
-ANGULAR
+Angular
 ` angular.ng-template `
 ` cyrilletuzi.angular-schematics `
 
-NEST
+Nest
 ` abhijoybasak.nestjs-files `
 ` ashinzekene.nestjs `
+
+NativeScript
+` nativescript.nativescript `
 
 SOCKET.IO
 ` litleleprikon.socket-io-vscode `
