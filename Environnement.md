@@ -13,6 +13,7 @@ Tag `latest`
 
 ## Extensions VSCode
 Général
+` rangav.vscode-thunder-client `
 ` esbenp.prettier-vscode `
 
 Angular
