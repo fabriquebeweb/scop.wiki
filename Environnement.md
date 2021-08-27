@@ -1,7 +1,7 @@
 ## Docker
 
-IMAGE `bwb34/scop`
-TAG `latest`
+Image `bwb34/scop`
+Tag `latest`
 
 ` $ docker pull bwb34/scop:latest `
 
