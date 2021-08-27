@@ -3,9 +3,11 @@
 Image `bwb34/scop`
 Tag `latest`
 
-` $ docker pull bwb34/scop:latest `
+1. Ouvrir Docker afin de pouvoir installer les images
+2. Ouvrir un distributeur linux (par exemple Kali Linux) et lancer les commandes suivantes :
+  ` $ docker pull bwb34/scop:latest `
 
-` $ docker run -dti --name CONTAINER_NAME -p CONTAINER_PORT:80 bwb34/scop:latest `
+  ` $ docker run -dti --name CONTAINER_NAME -p CONTAINER_PORT:80 bwb34/scop:latest `
 
 ## Extensions VSCode
 Général
