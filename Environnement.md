@@ -11,6 +11,9 @@ Tag `latest`
   ` $ docker run -dti --name CONTAINER_NAME -p CONTAINER_PORT:80 bwb34/scop:latest `
   _(dans CONTAINER_PORT nous avons mis 15000)_
 
+3. Ouvrir VS Code et lancer l'image Docker qu'on vient d'installer (attach to running container) 
+4. On accède à notre dossier de travail "app" au travers de Open Folder -> /root/app/ et une fois ouvert dedans on trouvera un dossier api, cdn et client, ainsi qu'un README.md
+
 ## Extensions VSCode
 Général
 ` rangav.vscode-thunder-client `
