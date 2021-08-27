@@ -9,6 +9,9 @@
 2. [Je suis un animateur de l'AG](https://github.com/fabriquebeweb/scop/wiki/User-Stories#je-suis-lanimateur-de-lag)
    * [Prototype](https://github.com/fabriquebeweb/scop/wiki/User-Stories#prototype-1)
 ## Charte graphique
+## Environnement
+1. [Préparation Docker](https://github.com/fabriquebeweb/scop/wiki/Environnement#docker)
+2. [Extensions VS Code](https://github.com/fabriquebeweb/scop/wiki/Environnement#extensions-vscode)
 ## Technologies
 1. [Socket.IO](https://github.com/fabriquebeweb/scop/wiki/Socket.io)
 2. [Angular](https://github.com/fabriquebeweb/scop/wiki/Angular)
