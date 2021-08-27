@@ -1,4 +1,4 @@
-## DOCKER
+## Docker
 
 IMAGE `bwb34/scop`
 TAG `latest`
@@ -7,7 +7,7 @@ TAG `latest`
 
 ` $ docker run -dti --name CONTAINER_NAME -p CONTAINER_PORT:80 bwb34/scop:latest `
 
-## EXTENSIONS VSCODE
+## Extensions VSCode
 GENERAL
 ` esbenp.prettier-vscode `
 
