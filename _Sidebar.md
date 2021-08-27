@@ -1,8 +1,8 @@
 ## XXSCOP
 1. [Qu'est-ce que c'est XXSCOP](https://github.com/fabriquebeweb/scop/wiki/XXscop#quest-ce-que-xxscop)
 2. [Pourquoi l'utiliser?](https://github.com/fabriquebeweb/scop/wiki/XXscop#pourquoi-lutiliser)
-3. [Comment ça marche côté admin?](https://github.com/fabriquebeweb/scop/wiki/XXscop#ladministrateur-)
-4. [Comment ça marche côté utilisateur?](https://github.com/fabriquebeweb/scop/wiki/XXscop#lutilisateur-)
+3. [Comment ça marche le côté admin?](https://github.com/fabriquebeweb/scop/wiki/XXscop#ladministrateur-)
+4. [Comment ça marche le côté utilisateur?](https://github.com/fabriquebeweb/scop/wiki/XXscop#lutilisateur-)
 ## User Stories
 1. [Je suis un sociétaire](https://github.com/fabriquebeweb/scop/wiki/User-Stories#je-suis-un-soci%C3%A9taire)
    * [Prototype](https://github.com/fabriquebeweb/scop/wiki/User-Stories#prototype)
