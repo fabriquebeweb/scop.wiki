@@ -32,6 +32,9 @@ Angular
 ` angular.ng-template `
 ` cyrilletuzi.angular-schematics `
 
+Tailwind
+` bradlc.vscode-tailwindcss `
+
 Nest
 ` abhijoybasak.nestjs-files `
 ` ashinzekene.nestjs `
