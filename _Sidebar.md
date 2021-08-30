@@ -13,6 +13,7 @@
 ## Environnement
 1. [Installation environnement](https://github.com/fabriquebeweb/scop/wiki/Environnement#docker)
 2. [Extensions VS Code](https://github.com/fabriquebeweb/scop/wiki/Environnement#extensions-vscode)
+3. [GIT](https://github.com/fabriquebeweb/scop/wiki/GIT)
 ## Technologies
 1. [Socket.IO](https://github.com/fabriquebeweb/scop/wiki/Socket.io)
 2. [Angular](https://github.com/fabriquebeweb/scop/wiki/Angular)
