@@ -9,6 +9,7 @@
 2. [Je suis un animateur de l'AG](https://github.com/fabriquebeweb/scop/wiki/User-Stories#je-suis-lanimateur-de-lag)
    * [Prototype](https://github.com/fabriquebeweb/scop/wiki/User-Stories#prototype-1)
 ## Charte graphique
+1. [Miro](https://github.com/fabriquebeweb/scop/wiki/Charte-graphique)
 ## Environnement
 1. [Installation environnement](https://github.com/fabriquebeweb/scop/wiki/Environnement#docker)
 2. [Extensions VS Code](https://github.com/fabriquebeweb/scop/wiki/Environnement#extensions-vscode)
