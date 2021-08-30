@@ -1,5 +1,9 @@
+### Doc Faker.js
+
+[GitHub Faker.js](https://github.com/marak/Faker.js/)
+
 ### API Methods
-1. address
+**1. address**
   * zipCode
 * zipCodeByState
 * city
@@ -23,7 +27,7 @@
 * ordinalDirection
 * nearbyGPSCoordinate
 * timeZone
-2. animal
+**2. animal**
 * dog
 * cat
 * snake
@@ -38,7 +42,7 @@
 * insect
 * rabbit
 * type
-3. commerce
+**3. commerce**
 * color
 * department
 * productName
@@ -47,7 +51,7 @@
 * productMaterial
 * product
 * productDescription
-4. company
+**4. company**
 * suffixes
 * companyName
 * companySuffix
@@ -59,12 +63,12 @@
 * bsAdjective
 * bsBuzz
 * bsNoun
-5. database
+**5. database**
 * column
 * type
 * collation
 * engine
-6. datatype
+**6. datatype**
 * umber
 * float
 * datetime
@@ -83,8 +87,8 @@
 * soon
 * month
 * weekday
-8. fake
-9. finance
+**8. fake**
+**9. finance**
 * account
 * accountName
 * routingNumber
@@ -102,20 +106,20 @@
 * iban
 * bic
 * transactionDescription
-10. git
+**10. git**
 * branch
 * commitEntry
 * commitMessage
 * commitSha
 * shortSha
-11. hacker
+**11. hacker**
 * abbreviation
 * adjective
 * noun
 * verb
 * ingverb
 * phrase
-12. helpers
+**12. helpers**
 * randomize
 * slugify
 * replaceSymbolWithNumber
@@ -129,7 +133,7 @@
 * contextualCard
 * userCard
 * createTransaction
-13. image
+**13. image**
 * image
 * avatar
 * imageUrl
@@ -150,7 +154,7 @@
 * lorempixel
 * unsplash
 * lorempicsum
-14. internet
+**14. internet**
 * avatar
 * email
 * exampleEmail
@@ -168,7 +172,7 @@
 * color
 * mac
 * password
-15. lorem
+**15. lorem**
 * word
 * words
 * sentence
@@ -178,13 +182,13 @@
 * paragraphs
 * text
 * lines
-16. mersenne
+**16. mersenne**
 * rand
 * seed
 * seed_array
-17. music
+**17. music**
 * genre
-18. name
+**18. name**
 * firstName
 * lastName
 * middleName
@@ -197,11 +201,11 @@
 * jobDescriptor
 * jobArea
 * jobType
-19. phone
+**19. phone**
 * phoneNumber
 * phoneNumberFormat
 * phoneFormats
-20. system
+**20. system**
 * fileName
 * commonFileName
 * mimeType
@@ -212,10 +216,10 @@
 * directoryPath
 * filePath
 * semver
-21. time
+**21. time**
 * recent
-22. unique
-23. vehicle
+**22. unique**
+**23. vehicle**
 * vehicle
 * manufacturer
 * model
