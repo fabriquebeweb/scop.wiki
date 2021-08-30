@@ -1,6 +1,6 @@
 ### API Methods
-* address
-- zipCode
+1. address
+  * zipCode
 * zipCodeByState
 * city
 * cityPrefix
