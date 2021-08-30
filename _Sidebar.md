@@ -22,3 +22,4 @@
 5. [TypeORM](https://github.com/fabriquebeweb/scop/wiki/TypeORM)
 6. [CDN](https://github.com/fabriquebeweb/scop/wiki/CDN)
 7. [Providers](https://github.com/fabriquebeweb/scop/wiki/Providers)
+8. [Faker.js](https://github.com/fabriquebeweb/scop/wiki/Faker.js)
