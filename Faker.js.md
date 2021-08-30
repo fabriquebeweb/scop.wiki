@@ -3,8 +3,9 @@
 [GitHub Faker.js](https://github.com/marak/Faker.js/)
 
 ### API Methods
+
 **1. address**
-  * zipCode
+* zipCode
 * zipCodeByState
 * city
 * cityPrefix
@@ -27,6 +28,7 @@
 * ordinalDirection
 * nearbyGPSCoordinate
 * timeZone
+
 **2. animal**
 * dog
 * cat
@@ -42,6 +44,7 @@
 * insect
 * rabbit
 * type
+
 **3. commerce**
 * color
 * department
@@ -51,6 +54,7 @@
 * productMaterial
 * product
 * productDescription
+
 **4. company**
 * suffixes
 * companyName
@@ -63,11 +67,13 @@
 * bsAdjective
 * bsBuzz
 * bsNoun
+
 **5. database**
 * column
 * type
 * collation
 * engine
+
 **6. datatype**
 * umber
 * float
@@ -78,7 +84,8 @@
 * hexaDecimal
 * json
 * array
-7. date
+
+**7. date**
 * past
 * future
 * between
@@ -87,7 +94,9 @@
 * soon
 * month
 * weekday
+
 **8. fake**
+
 **9. finance**
 * account
 * accountName
@@ -106,12 +115,14 @@
 * iban
 * bic
 * transactionDescription
+
 **10. git**
 * branch
 * commitEntry
 * commitMessage
 * commitSha
 * shortSha
+
 **11. hacker**
 * abbreviation
 * adjective
@@ -119,6 +130,7 @@
 * verb
 * ingverb
 * phrase
+
 **12. helpers**
 * randomize
 * slugify
@@ -133,6 +145,7 @@
 * contextualCard
 * userCard
 * createTransaction
+
 **13. image**
 * image
 * avatar
@@ -154,6 +167,7 @@
 * lorempixel
 * unsplash
 * lorempicsum
+
 **14. internet**
 * avatar
 * email
@@ -172,6 +186,7 @@
 * color
 * mac
 * password
+
 **15. lorem**
 * word
 * words
@@ -182,12 +197,15 @@
 * paragraphs
 * text
 * lines
+
 **16. mersenne**
 * rand
 * seed
 * seed_array
+
 **17. music**
 * genre
+
 **18. name**
 * firstName
 * lastName
@@ -201,10 +219,12 @@
 * jobDescriptor
 * jobArea
 * jobType
+
 **19. phone**
 * phoneNumber
 * phoneNumberFormat
 * phoneFormats
+
 **20. system**
 * fileName
 * commonFileName
@@ -216,9 +236,12 @@
 * directoryPath
 * filePath
 * semver
+
 **21. time**
 * recent
+
 **22. unique**
+
 **23. vehicle**
 * vehicle
 * manufacturer
