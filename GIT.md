@@ -1,4 +1,4 @@
-## PULL
+### PULL
 
 Pour faire un pull du master, écrire dans le terminal : 
 
