@@ -1,4 +1,4 @@
-What Socket.IO is
+Socket.IO: u
 
 Socket.IO is a library that enables real-time, bidirectional and event-based communication between the browser and the server. It consists of:
 
