@@ -26,7 +26,7 @@ Tag `latest`
 Général
 ` christian-kohler.npm-intellisense `
 ` rangav.vscode-thunder-client `
-` esbenp.prettier-vscode `
+` editorconfig.editorconfig `
 
 Angular
 ` angular.ng-template `
