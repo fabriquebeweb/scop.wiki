@@ -75,7 +75,7 @@
 * engine
 
 **6. datatype**
-* umber
+* number
 * float
 * datetime
 * string
