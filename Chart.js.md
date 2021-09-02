@@ -2,7 +2,7 @@ Source : [Chart.js](https://tudip.com/blog-post/how-to-implement-chart-js-in-ang
 
 Installer chart.js dans un Angular Projet :
 
-` npm install ng2.charts chart.js  `
+` npm install ng2-charts chart.js  `
 
 Importer le Chart dans son COMPONENT :
 
