@@ -24,8 +24,9 @@ Tag `latest`
 
 ## Extensions VSCode
 Général
-` christian-kohler.npm-intellisense `
+` github.vscode-pull-request-github `
 ` rangav.vscode-thunder-client `
+` christian-kohler.npm-intellisense `
 ` editorconfig.editorconfig `
 
 Angular
@@ -35,12 +36,12 @@ Angular
 Tailwind
 ` bradlc.vscode-tailwindcss `
 
+MJML
+` mjmlio.vscode-mjml `
+
 Nest
 ` abhijoybasak.nestjs-files `
 ` ashinzekene.nestjs `
 
-NativeScript
-` nativescript.nativescript `
-
-Socket.IO
-` litleleprikon.socket-io-vscode `
+SQLite
+` alexcvzz.vscode-sqlite `
